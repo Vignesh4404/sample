@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;;
+            display:flex ;
+            justify-content: center;
+            align-items: center;
+            background-image: url(https://static.vecteezy.com/system/resources/thumbnails/042/712/089/small/abstract-geometric-modern-with-leaf-wave-green-color-background-for-template-poster-flyer-design-illustration-vector.jpg);
+            background-size: cover;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .main{
+            width: 700px;
+            height: 400px;
+            background: white;
+            border-radius: 20px;
+            position: relative;
+            box-shadow: 0 0 10px gold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .m1{
+            text-align: center;
+        }
+        h1{
+            background: #666;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+
+        }
+        input{
+            width: 250px;
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        button{
+            width: 250px;
+            padding: 10px;
+            border: none;
+            background: #444;
+            color: white;
+            border-radius: 5px;
+            cursor: poiter;
+            margin-bottom: 15px;
+
+        }
+        .opt{
+            width: 250px;
+            padding: 15px;
+            background: #ccc;
+            border-radius: 5px;
+            margin: auto;
+        }
+        /* .le{
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            width: 120px;
+        }
+            .ri{
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            width: 120px;
+
+        } */
+    </style>
+</head>
+<body>
+    <div class="main">
+        <img src="./rapunzel-removebg-preview.png" alt="" class="le">
+        <div class="m1">
+            <h1>ALPHABETICAL SORTING.....</h1>
+            <label for="">ENTER A STRING</label>
+            <input type="text" name="" id="text">
+            <button onclick="myfun()">CALCULATE</button>
+            <div class="opt" id="op"></div>
+        </div>
+        <img src="./FLYN_RIDDER-removebg-preview.png" alt="" class="ri">
+    </div>
+    <script>
+        function myfun(){
+        var a=document.getElementById("text").value;
+        var u="";
+        var l="";
+        for( let i of a){
+            if (i>="A" && i<="Z"){
+                u+=i;
+            }
+            else{
+                l+=i;
+            }
+        }
+        console.log(l+u);
+        var d=[...u].sort().join('');
+        var e=[...l].sort().join('');
+        var p=document.getElementById("op");
+        p.innerHTML=e+d
+        console.log(e+d)
+    }
+    </script>
+</body>
+</html>
